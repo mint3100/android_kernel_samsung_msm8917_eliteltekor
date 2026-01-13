@@ -1,0 +1,45 @@
+
+==============================================
+START : FUNC_BUILD_KERNEL
+==============================================
+
+build project=k
+build common config=msm8937_sec_defconfig 
+build variant config=msm8937_sec___defconfig 
+build secure option= 
+build SEANDROID option= 
+build selinux defconfig=selinux_defconfig 
+build selinux log defconfig=selinux_log_defconfig 
+build tima defconfig= 
+[33m
+Help
+./build_msm8917_kernel.sh $1 $2 $3
+  $1 : 
+	for elitelte kor use elitelte_kor
+	for elitelte chn use elitelte_chn_open
+	for j3poplte usa spr use j3poplte_usa_spr
+	for j3poplte usa usc use j3poplte_usa_usc
+	for j3poplte usa vzw use j3poplte_usa_vzw
+	for j3poplte usa vzwpp use j3poplte_usa_vzwpp
+	for j3poplte usa acg use j3poplte_usa_acg
+	for j3poplte usa lra use j3poplte_usa_lra
+	for j1y17lte eur open use j1y17lte_eur_open
+	for j2y18lte mea open use j2y18lte_mea_open
+	for j3y17qlte swa open use j3y17qlte_swa_open
+	for gta2slte eur open use gta2slte_eur_open
+	for gta2slte sea open use gta2slte_sea_open
+	for gta2slte cis ser use gta2slte_cis_ser
+	for gta2slte swa open use gta2slte_swa_open
+	for gta2slte usa att use gta2slte_usa_att
+	for gta2slte chn open use gta2slte_chn_open
+	for gta2slte kor skt use gta2slte_kor_skt
+	for gta2slte kor ktt use gta2slte_kor_ktt
+	for gta2slte kor lgt use gta2slte_kor_lgt
+	for gta2slte chn hk use gta2slte_chn_hk
+	for gta2swifi sea open use gta2swifi_sea_open
+	for gta2swifi chn open use gta2swifi_chn_open
+  $2 : 
+	-B or Nothing  (-B : Secure Binary)
+  $3 : 
+	-E or Nothing  (-E : SEANDROID Binary)
+[0m
